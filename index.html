@@ -863,6 +863,23 @@ section .container { padding: 0; }
 .editorial-hero .hero-cta .editorial-secondary {background:rgba(251,247,247,.35);color:#3D2E2E;}
 @media(max-width:600px){.editorial-hero{min-height:510px;background-image:linear-gradient(90deg,rgba(251,247,247,.88),rgba(251,247,247,.62)),url('hero-hydrangea.jpg?v=4');background-position:65% center;}.editorial-hero .hero-marquee{gap:6px;margin-bottom:24px;}.editorial-hero h1{font-size:clamp(1.8rem,6.5vw,2.5rem);}.editorial-hero .hero-cta .btn{padding:12px 20px;}}
 @media(min-width:601px){.editorial-hero .container{padding-left:clamp(24px,5vw,80px);}}
+.editorial-blog{background:#FBF7F7;font-family:'Onest',sans-serif;padding:clamp(42px,6vw,76px) var(--pad);}
+.editorial-blog .container{max-width:1200px;}
+.editorial-blog-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px;}
+.editorial-blog h2{font-family:'Prata',Georgia,serif;font-weight:400;font-size:clamp(1.65rem,3vw,2.5rem);}
+.editorial-blog .section-label{font-family:'Onest',sans-serif;color:#795959;}
+.editorial-all{font-size:.85rem;color:#795959;white-space:nowrap;}
+.editorial-blog .blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0;}
+.editorial-blog .blog-card{display:flex;flex-direction:column;background:transparent;border:0;border-radius:0;overflow:hidden;box-shadow:none;}
+.editorial-blog .blog-cover{height:auto;aspect-ratio:3/2;border-radius:4px;position:relative;}
+.editorial-blog .blog-cover-label,.editorial-blog .blog-cover-bg{display:none;}
+.editorial-blog .blog-body{padding:16px 0 0;display:flex;flex-direction:column;flex:1;gap:10px;}
+.editorial-blog .blog-meta{display:flex;flex-wrap:wrap;gap:7px;font-size:.7rem;color:#795959;}
+.editorial-blog .blog-tag{font-size:inherit;color:inherit;}
+.editorial-blog .blog-title{font-family:'Prata',Georgia,serif;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:400;line-height:1.5;color:#3D2E2E;}
+.editorial-blog .blog-excerpt{font-size:.83rem;line-height:1.65;color:#6B4E4E;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.editorial-blog .blog-footer-row{display:flex;justify-content:space-between;gap:8px;margin-top:auto;font-size:.75rem;color:#795959;}
+@media(max-width:700px){.editorial-blog .blog-grid{grid-template-columns:1fr;gap:30px;}.editorial-blog .blog-title{font-size:1.2rem;}}
 </style>
 </head>
 <body>
@@ -888,6 +905,44 @@ section .container { padding: 0; }
     <div class="hero-cta"><a href="blog.html" class="btn">Читать блог</a><a href="products/index.html" class="btn editorial-secondary">Мои продукты</a></div>
   </div>
 </header>
+
+<!-- BLOG -->
+<section class="blog editorial-blog"><div class="container"><div class="editorial-blog-head"><div><div class="section-label">Блог</div><h2>Свежие статьи</h2></div><a href="blog.html" class="editorial-all">Все статьи →</a></div><div class="blog-grid"><a href="blog/millenialy-ustali.html" class="blog-card" data-category="личность">
+        <div class="blog-cover" style="background-image:url('blog/images/millenialy-ustali.jpg');background-size:cover;background-position:center;background-color:#EDD8D8">
+          <div class="blog-cover-bg"></div>
+          <span class="blog-cover-label">Энергия и ресурс</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span class="blog-tag">Энергия и ресурс</span><span class="blog-dot">·</span><span class="blog-date">20 ноября 2026</span></div>
+          <div class="blog-title">Миллениалы устали. Но почему мы всё ещё пытаемся заслужить отдых?</div>
+          <div class="blog-excerpt">Мы успели пожить без интернета, выучить номера телефонов наизусть, записывать музыку с радио на кассеты, а потом освоили смартфоны, социальные сети и необходимость быть доступными практически круглосуточно.</div>
+          <div class="blog-footer-row"><span class="blog-read">Читать →</span><span class="blog-time">5 мин</span></div>
+        </div>
+      </a>
+<a href="blog/zabota-eto-razocharovyvat.html" class="blog-card" data-category="личность">
+        <div class="blog-cover" style="background-image:url('blog/images/zabota-eto-razocharovyvat.jpg');background-size:cover;background-position:center;background-color:#EDD8D8">
+          <div class="blog-cover-bg"></div>
+          <span class="blog-cover-label">Личность</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span class="blog-tag">Личность</span><span class="blog-dot">·</span><span class="blog-date">14 июня 2026</span></div>
+          <div class="blog-title">Забота о себе – это умение разочаровывать людей</div>
+          <div class="blog-excerpt">Откройте любую подборку про self-care: красивые картинки, приятная эстетика. Но настоящая забота о себе заключается в другом. И об этом не снимают сторис.</div>
+          <div class="blog-footer-row"><span class="blog-read">Читать →</span><span class="blog-time">3 мин</span></div>
+        </div>
+      </a>
+<a href="blog/ozhidaniya-v-otnosheniyakh.html" class="blog-card" data-category="отношения">
+        <div class="blog-cover" style="background-image:url('blog/images/ozhidaniya-v-otnosheniyakh.jpg');background-size:cover;background-position:center;background-color:#EDD8D8">
+          <div class="blog-cover-bg"></div>
+          <span class="blog-cover-label">Отношения</span>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span class="blog-tag">Отношения</span><span class="blog-dot">·</span><span class="blog-date">12 июня 2026</span></div>
+          <div class="blog-title">Про ожидания в отношениях</div>
+          <div class="blog-excerpt">Нас учат, что взрослые люди сами закрывают все свои потребности. Но это так не работает.</div>
+          <div class="blog-footer-row"><span class="blog-read">Читать →</span><span class="blog-time">3 мин</span></div>
+        </div>
+      </a></div></div></section>
 
 <!-- PAIN -->
 <section class="pain">
@@ -1039,41 +1094,6 @@ section .container { padding: 0; }
         <p class="review-text">Впервые за несколько лет я вижу, что меня радует по-настоящему, а что вытягивает силы. И не абстрактно, а конкретно, потому что начала всё записывать.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- BLOG -->
-<section class="blog">
-  <div class="container">
-    <div class="section-label">статьи</div>
-    <h2>Про энергию и slowlife</h2>
-    <div class="blog-grid">
-      <a href="blog/ustalost-bez-prichiny.html" class="blog-card">
-        <div class="blog-cover" style="background-image:url('blog/images/ustalost-bez-prichiny.jpg');background-size:cover;background-position:center top">⚡</div>
-        <div class="blog-body">
-          <div class="blog-tag">Энергия и ресурс</div>
-          <div class="blog-title">Усталость без причины — это миф</div>
-          <div class="blog-link">Читать →</div>
-        </div>
-      </a>
-      <a href="blog/work-life-balance.html" class="blog-card">
-        <div class="blog-cover" style="background-image:url('blog/images/work-life-balance.jpg');background-size:cover;background-position:center">⚡</div>
-        <div class="blog-body">
-          <div class="blog-tag">Энергия и ресурс</div>
-          <div class="blog-title">Что не так с work-life balance?</div>
-          <div class="blog-link">Читать →</div>
-        </div>
-      </a>
-      <a href="blog/10-veschey-otdykh.html" class="blog-card">
-        <div class="blog-cover" style="background-image:url('blog/images/10-veschey-otdykh.jpg');background-size:cover;background-position:center">☕</div>
-        <div class="blog-body">
-          <div class="blog-tag">Энергия и ресурс</div>
-          <div class="blog-title">10 вещей, которые ошибочно считают отдыхом</div>
-          <div class="blog-link">Читать →</div>
-        </div>
-      </a>
-    </div>
-    <a href="blog.html" class="blog-more">Все статьи →</a>
   </div>
 </section>
 
