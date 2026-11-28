@@ -43,3 +43,5 @@ nav.nav .social-icon[aria-label="Одноклассники"] svg,footer.footer 
 nav.nav .social-icon[aria-label="Дзен"] svg,footer.footer .social-icon[aria-label="Дзен"] svg{width:20px;height:20px;}
 nav.nav .social-icon:focus-visible,footer.footer .social-icon:focus-visible{outline:2px solid #D4B8B8;outline-offset:2px;}
 @media(max-width:640px){footer.footer .social-icon{width:44px;height:44px;}footer.footer .social-icons{gap:0;}}
+
+nav.nav .social-icon[aria-label="Одноклассники"] svg,footer.footer .social-icon[aria-label="Одноклассники"] svg{width:20px;height:20px;overflow:visible;}
