@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Миллениалы устали. Но почему мы всё ещё пытаемся заслужить отдых? – Юля Инамора</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --dark:#3D2E2E;--dark-mid:#6B4E4E;--accent:#B58E8E;--accent-lt:#D4B8B8;
   --mid:#EDD8D8;--light:#F5ECEC;--lighter:#FBF7F7;--white:#FFFFFF;
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
+  --serif:'Prata',Georgia,serif;--sans:'Onest',system-ui,sans-serif;
   --r-sm:6px;--r-md:10px;--r-lg:16px;--max:1100px;--pad:clamp(20px,5vw,80px);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -166,6 +166,31 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
   .related-grid{grid-template-columns:1fr}
   .product-teaser{flex-direction:column;text-align:center}
 }
+/* Editorial article pilot */
+body{font-weight:400;}
+.article-layout{display:block;max-width:900px;padding:0 clamp(20px,5vw,48px);}
+.article-layout main{min-width:0;}
+.article-meta{justify-content:center;gap:10px;margin-bottom:20px;}
+.article-tag{background:transparent;color:#795959;padding:0;font-weight:500;letter-spacing:.06em;}
+.article-title{font-family:var(--serif);font-size:clamp(1.65rem,3.3vw,2.65rem);font-style:normal;font-weight:400;line-height:1.35;text-align:center;margin:0 auto 28px;}
+.article-cover{height:auto;aspect-ratio:3/2;margin-bottom:40px;}
+.article-body,.article-share{max-width:680px;margin-left:auto;margin-right:auto;}
+.article-body p{font-size:1rem;line-height:1.85;margin-bottom:20px;}
+.article-body h2{font-size:clamp(1.15rem,2.2vw,1.5rem);font-style:normal;font-weight:400;line-height:1.45;margin:38px 0 16px;}
+.pull-quote,.article-callout,.closing-block,.phrases-block{background:#F5ECEC;border:1px solid #D4B8B8;border-radius:var(--r-lg);padding:24px 28px;}
+.pull-quote p,.article-callout p,.closing-block p{font-family:var(--serif);font-style:normal;font-size:1.05rem;line-height:1.75;color:#3D2E2E;margin:0;}
+.phrases-label{color:#795959;}.phrase-item{font-family:var(--sans);font-style:normal;color:#3D2E2E;}
+.closing-block{text-align:left;}
+.product-teaser{background:#F5ECEC;border:1px solid #D4B8B8;padding:24px;gap:16px;}
+.product-teaser-body p{font-style:normal;font-size:1.15rem;color:#3D2E2E;margin:8px 0;}
+.product-teaser-body small{display:block;color:#795959;}
+.product-teaser-btn{background:#3D2E2E;color:#FBF7F7;}
+.article-share{flex-wrap:wrap;}
+.related h2{font-size:clamp(1.4rem,2.2vw,1.85rem);font-weight:400;}
+.related-card{border-radius:var(--r-lg);}
+.related-body{padding:20px;}
+.related-title{font-size:1rem;line-height:1.5;}
+@media(max-width:640px){.article-cover{margin-bottom:28px;}.article-body p{font-size:.95rem;}.pull-quote,.article-callout,.closing-block,.phrases-block{padding:20px;}.product-teaser{text-align:left;align-items:flex-start;}}
 </style>
 <link rel="stylesheet" href="../site-shell.css">
 <script defer src="../site-shell.js"></script>
@@ -199,7 +224,7 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
 
 <div class="breadcrumb"><div class="breadcrumb-inner">
   <a href="../index.html">Главная</a><span class="sep">›</span>
-  <a href="../blog.html">Статьи</a><span class="sep">›</span>
+  <a href="../blog.html">Блог</a><span class="sep">›</span>
   <span>Миллениалы устали</span>
 </div></div>
 
@@ -208,7 +233,7 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
 
     <main>
       <div class="article-meta">
-        <span class="article-tag">Энергия и ресурс</span>
+        <span class="article-tag">Энергия и привычки</span>
         <span class="article-dot">·</span>
         <span class="article-date">22 мая 2025</span>
         <span class="article-dot">·</span>
@@ -218,7 +243,7 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
 
       <div class="article-cover">
         <img src="../blog/images/millenialy-ustali.jpg" alt="" onerror="this.style.display='none'">
-        <span style="position:absolute;bottom:12px;right:12px;font-size:.65rem;color:rgba(255,255,255,.5);background:rgba(0,0,0,.3);padding:3px 8px;border-radius:3px">Юля Инамора</span>
+        
       </div>
 
       <div class="article-body">
@@ -345,14 +370,7 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
 
         <p>Это условные цифры, они нужны только для того, чтобы заметить закономерности своей жизни. Иногда оказывается, что больше всего утомляет вовсе не работа, на которую мы привыкли жаловаться, а, например, постоянное общение, бытовые решения или необходимость всё время куда-то спешить. И тогда становится понятнее, что именно стоит менять.</p>
 
-        <a href="../products/planer.html" class="product-teaser">
-          <div class="product-teaser-icon">⚡</div>
-          <div class="product-teaser-body">
-            <p>Устали считать вручную? Планер покажет ваших вампиров автоматически</p>
-            <small>28 дней наблюдений. Google Таблица сама строит графики и выделяет паттерны. Работает с телефона.</small>
-          </div>
-          <span class="product-teaser-btn">Попробовать планер</span>
-        </a>
+        <a href="../products/planer.html" class="product-teaser"><div class="product-teaser-body"><small>Мои продукты · готовится к запуску</small><p>Дневник энергии и привычек</p><small>Инструмент для наблюдения за своей энергией и привычками. PDF · Google Sheets · приложение.</small></div><span class="product-teaser-btn">Подробнее →</span></a>
 
         <h2>Мы не обязаны всю жизнь сдавать экзамен на успешность</h2>
 
@@ -373,29 +391,7 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
       </div>
     </main>
 
-    <aside class="article-sidebar">
-      <div class="sidebar-card">
-        <p style="font-size:.65rem;color:#B58E8E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Бесплатно · PDF для печати</p>
-        <h4>Планер энергетического баланса</h4>
-        <p>Распечатайте и заполняйте от руки. 28 дней наблюдений.</p>
-        <div class="sidebar-price" style="color:#B58E8E">Бесплатно</div>
-        <a href="../products/free/planer.html" style="display:block;width:100%;text-align:center;border:1px solid var(--accent);background:transparent;color:var(--accent);font-size:.85rem;font-weight:500;padding:13px 0;border-radius:var(--r-sm);box-sizing:border-box">Скачать PDF ↓</a>
-      </div>
-      <div class="sidebar-card" style="background:var(--light);border-color:var(--accent)">
-        <p style="font-size:.65rem;color:#B58E8E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Google Таблица · 490 ₽</p>
-        <h4>Планер энергетического баланса</h4>
-        <p>Вампиры и доноры автоматически. Работает с телефона.</p>
-        <div class="sidebar-price">490 ₽</div>
-        <a href="../products/planer.html#google" class="btn" style="width:100%;text-align:center;display:block">Купить</a>
-      </div>
-      <div class="sidebar-card" style="background:#3D2E2E;border:1px solid #3D2E2E">
-        <p style="font-size:.65rem;color:#D4B8B8;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Скоро · PDF · ~80 страниц</p>
-        <h4 style="color:#FBF7F7">Книга «Жизнь в ресурсе»</h4>
-        <p style="color:#D4B8B8">Скрипты «нет», антикризисный протокол, 50 доноров энергии.</p>
-        <div class="sidebar-price" style="color:#EDD8D8">Скоро</div>
-        <a href="https://t.me/in_amora" target="_blank" rel="noopener" style="display:block;width:100%;text-align:center;border:1.5px dashed #B58E8E;background:transparent;color:#D4B8B8;font-size:.85rem;font-weight:500;padding:11px 0;border-radius:var(--r-sm);box-sizing:border-box">✈ Telegram</a>
-      </div>
-    </aside>
+    
 
   </div>
 </div>
@@ -406,28 +402,17 @@ h3{font-size:clamp(1rem,2vw,1.3rem)}
     <h2>Похожие статьи</h2>
     <div class="related-grid">
       <a href="ustalost-bez-prichiny.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и ресурс</div><div class="related-title">Усталость без причины – это миф</div></div>
+        <div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">Усталость без причины – это миф</div></div>
       </a>
       <a href="10-veschey-otdykh.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и ресурс</div><div class="related-title">10 вещей, которые мешают нам отдыхать</div></div>
+        <div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">10 вещей, которые мешают нам отдыхать</div></div>
       </a>
       <a href="ustalost-ili-vygoranie.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и ресурс</div><div class="related-title">Усталость или выгорание: как отличить одно от другого</div></div>
+        <div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">Усталость или выгорание: как отличить одно от другого</div></div>
       </a>
     </div>
   </div>
 </section>
-
-<div class="cta-section" style="padding:clamp(32px,5vw,56px) var(--pad);background:var(--dark);text-align:center">
-  <h3 style="color:var(--lighter);font-style:italic;font-weight:400;margin-bottom:6px">Хотите пойти дальше?</h3>
-  <p style="color:var(--accent-lt);font-size:.88rem;margin-bottom:20px">Инструменты, которые помогут разобраться с вашей энергией</p>
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Планер</strong>28 дней · 490 ₽</div>
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Книга</strong>Скоро</div>
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Воркбук</strong>Скоро</div>
-  </div>
-  <a href="../index.html#products" style="display:inline-block;background:var(--accent);color:var(--dark);font-size:.85rem;font-weight:500;padding:13px 28px;border-radius:var(--r-sm)">Выбрать продукт →</a>
-</div>
 
 <footer class="footer"><div class="footer-inner">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
