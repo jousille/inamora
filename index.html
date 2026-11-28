@@ -910,6 +910,12 @@ section .container { padding: 0; }
 .ea-photo{overflow:hidden;position:relative;}.ea-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;}
 .es-links{gap:10px;margin-top:22px;}.es-links a{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 17px;border:1px solid #D4B8B8;border-radius:var(--r-md);background:#FBF7F7;color:#604949;text-decoration:none;transition:background .2s,border-color .2s;}.es-links a:hover,.es-links a:focus-visible{background:#EDD8D8;border-color:#B58E8E;}.es-links svg{flex-shrink:0;}@media(max-width:480px){.es-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:360px;margin-left:auto;margin-right:auto;}.es-links a{padding:10px 8px;font-size:.78rem;}}
 @media(max-width:480px){.es-links a:last-child{grid-column:1/-1;justify-self:center;}}
+/* Consistent site navigation typography */
+.nav,.footer,.mobile-menu{font-family:'Onest',sans-serif;font-weight:400;}
+.nav .nav-logo{font-family:'Prata',Georgia,serif;font-weight:400;font-size:1.1rem;}
+.nav .nav-links a{font-family:'Onest',sans-serif;font-weight:400;font-size:.78rem;}
+.footer .footer-nav a{font-family:'Onest',sans-serif;font-weight:400;font-size:.78rem;}
+.footer .footer-copy{font-family:'Onest',sans-serif;font-weight:400;font-size:.72rem;}
 </style>
 </head>
 <body>
@@ -994,8 +1000,8 @@ section .container { padding: 0; }
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
     <nav class="footer-nav">
       <a href="products/index.html">Купить</a>
-      <a href="products/free/index.html">Бесплатно</a>
       <a href="blog.html">Блог</a>
+      <a href="products/free/index.html">Бесплатно</a>
       <a href="privacy.html">Политика конфиденциальности</a>
     </nav>
 <div class="social-icons">
