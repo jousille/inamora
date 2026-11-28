@@ -848,6 +848,18 @@ section .container { padding: 0; }
 }
 .blog-more:hover { background: var(--light); }
 
+/* Editorial hero preview */
+.editorial-hero {background:#F5ECEC;color:#3D2E2E;padding:clamp(64px,10vw,128px) var(--pad);border-bottom:1px solid #D4B8B8;}
+.editorial-hero .container {max-width:900px;}
+.editorial-hero .hero-marquee {margin-bottom:36px;}
+.editorial-hero .hero-marquee span {color:#795959;}
+.editorial-name {font-size:.78rem;letter-spacing:.35em;margin-bottom:20px;color:#795959;}
+.editorial-hero h1 {color:#3D2E2E;font-size:clamp(2.8rem,7vw,5.6rem);font-style:normal;line-height:1.02;max-width:850px;margin:0 auto 24px;}
+.editorial-hero h1 em {font-weight:400;}
+.editorial-hero p {color:#604949;max-width:560px;font-weight:400;}
+.editorial-hero .hero-cta {flex-direction:row;justify-content:center;flex-wrap:wrap;gap:12px;}
+.editorial-hero .hero-cta .btn {background:#3D2E2E;color:#FBF7F7;border:1px solid #3D2E2E;}
+.editorial-hero .hero-cta .editorial-secondary {background:transparent;color:#3D2E2E;}
 </style>
 </head>
 <body>
@@ -865,20 +877,13 @@ section .container { padding: 0; }
 </div>
 
 <!-- HERO -->
-<header class="hero">
+<header class="hero editorial-hero">
   <div class="container">
-    <div class="hero-marquee">
-      <span>управление энергией</span><span class="dot">·</span>
-      <span>slow life</span><span class="dot">·</span>
-      <span>жизнь в ресурсе</span><span class="dot">·</span>
-      <span>архитектура жизни</span>
-    </div>
-    <h1>Жизнь в ресурсе: система для тех, кто устал успевать</h1>
-    <p>Планер, книга и воркбук – три шага к тому, чтобы перестать тратить себя на то, что не стоит ваших сил</p>
-    <div class="hero-cta">
-      <a href="products/index.html" class="btn">Выбрать свой шаг →</a>
-      <span class="hero-sub">Доступ навсегда · Работает с телефона и ПК</span>
-    </div>
+    <div class="hero-marquee"><span>lifestyle</span><span class="dot">·</span><span>самоорганизация</span><span class="dot">·</span><span>личное пространство</span></div>
+    <div class="editorial-name">INAMORA</div>
+    <h1>Искусство жить <em>по-своему</em></h1>
+    <p>О повседневной жизни, личном пространстве, привычках, эстетике и самоорганизации. Без культа продуктивности и необходимости быть лучшей версией себя.</p>
+    <div class="hero-cta"><a href="blog.html" class="btn">Читать блог</a><a href="products/index.html" class="btn editorial-secondary">Мои продукты</a></div>
   </div>
 </header>
 
