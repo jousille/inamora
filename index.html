@@ -880,6 +880,19 @@ section .container { padding: 0; }
 .editorial-blog .blog-excerpt{font-size:.83rem;line-height:1.65;color:#6B4E4E;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 .editorial-blog .blog-footer-row{display:flex;justify-content:space-between;gap:8px;margin-top:auto;font-size:.75rem;color:#795959;}
 @media(max-width:700px){.editorial-blog .blog-grid{grid-template-columns:1fr;gap:30px;}.editorial-blog .blog-title{font-size:1.2rem;}}
+.editorial-products{background:#F5ECEC;color:#3D2E2E;padding:clamp(42px,6vw,76px) var(--pad);font-family:'Onest',sans-serif;}
+.editorial-products .container{max-width:1200px;}
+.editorial-products h2{font-family:'Prata',Georgia,serif;font-size:clamp(1.4rem,2.2vw,1.85rem);font-weight:400;color:#3D2E2E;}
+.editorial-products .section-label{font-family:'Onest',sans-serif;color:#795959;}
+.ep-intro{max-width:680px;font-size:.95rem;line-height:1.7;margin:0 0 28px;color:#604949;}
+.ep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
+.ep-card{background:#FBF7F7;border:1px solid #D4B8B8;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px;}
+.ep-format{font-size:.72rem;color:#795959;letter-spacing:.05em;text-transform:uppercase;}
+.ep-card h3{font-family:'Prata',Georgia,serif;font-weight:400;font-size:clamp(1.15rem,1.8vw,1.5rem);line-height:1.4;margin:0;color:#3D2E2E;}
+.ep-card p{font-size:.9rem;line-height:1.7;color:#604949;margin:0 0 12px;}
+.ep-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;color:#795959;}
+.ep-bottom a{color:#3D2E2E;text-decoration:underline;text-underline-offset:4px;}
+@media(max-width:700px){.ep-grid{grid-template-columns:1fr;gap:16px;}}
 </style>
 </head>
 <body>
@@ -944,100 +957,15 @@ section .container { padding: 0; }
         </div>
       </a></div></div></section>
 
-<!-- PAIN -->
-<section class="pain">
-  <div class="container">
-    <div class="section-label">узнаёте себя?</div>
-    <h2>Вам знакомо это ощущение?</h2>
-    <div class="pain-grid">
-      <div class="pain-card">
-        <div class="pain-icon">⚡</div>
-        <h4>Усталость без причины</h4>
-        <p>Сделали всего пару дел, а чувствуете себя выжатой как лимон. Всё из-за дел-«вампиров», которых вы не замечаете.</p>
-      </div>
-      <div class="pain-card">
-        <div class="pain-icon">⏳</div>
-        <h4>Время идёт, а ничего не меняется</h4>
-        <p>Пробовали планеры и тайм-менеджмент. Но проблема была не во времени, а в нехватке энергии.</p>
-      </div>
-      <div class="pain-card">
-        <div class="pain-icon">🌀</div>
-        <h4>Чувство вины за отдых</h4>
-        <p>Отдыхать сложно: нужно успеть переделать кучу дел. Но именно это и держит вас в постоянном «минусе».</p>
-      </div>
-      <div class="pain-card">
-        <div class="pain-icon">🧠</div>
-        <h4>Мозг не отдыхает</h4>
-        <p>Мысли, списки, прокручивание сценариев, обязательства без конца. Внутренний диалог работает 24/7.</p>
-      </div>
-    </div>
-    <p class="pain-note">Если узнали себя хотя бы в одном пункте – всё в порядке. Дело не в вас. Вам просто нужна система, которая покажет, куда уходит ваша энергия, и поможет это изменить.</p>
-  </div>
-</section>
-
 <!-- PRODUCTS -->
-<section class="products" id="products">
-  <div class="container">
-    <div class="section-label">инструменты</div>
-    <h2>Ваша система жизни в ресурсе</h2>
-    
-<div class="prod-grid">
-  <div class="prod-card p1">
-    <span class="prod-num">01</span>
-    <h3>Планер энергетического баланса</h3>
-    <p class="prod-format" style="font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">PDF для печати</p>
-    <p>Распечатайте и заполняйте от руки.</p>
-    <div class="prod-price" style="color:var(--accent)">Бесплатно</div>
-    <a href="products/free/planer.html" class="btn">Скачать PDF →</a>
-  </div>
-  <div class="prod-card p1" style="border-color:var(--accent)">
-    <span class="prod-num">02</span>
-    <h3>Планер энергетического баланса</h3>
-    <p class="prod-format" style="font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">Google Таблица</p>
-    <p>Энергетические «вампиры» и «доноры» определяются автоматически. Работает с телефона и компьютера.</p>
-    <div class="prod-price">490 ₽</div>
-    <a href="products/planer.html#google" class="btn" style="display:block;text-align:center;">Купить →</a>
-  </div>
-  <div class="prod-card p3" style="position:relative;opacity:.55;pointer-events:none">
-    <span style="position:absolute;top:12px;right:12px;background:rgba(255,255,255,.12);color:var(--accent-lt);font-size:.65rem;padding:3px 8px;border-radius:3px;letter-spacing:.06em">СКОРО</span>
-    <span class="prod-num">03</span>
-    <h3>Книга «Жизнь в ресурсе»</h3>
-    <p class="prod-format" style="font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">~80 страниц · PDF</p>
-    <p style="color:var(--accent-lt)">Скрипты вежливых отказов, антикризисный протокол, 50 «доноров» энергии.</p>
-    <div class="prod-price" style="color:var(--accent-lt)">Скоро</div>
-    <a href="https://t.me/in_amora" class="btn btn-outline" target="_blank" rel="noopener" style="display:block;text-align:center;pointer-events:all;opacity:.85">Следить в Telegram</a>
-  </div>
-  <div class="prod-card p3" style="position:relative;opacity:.55;pointer-events:none">
-    <span style="position:absolute;top:12px;right:12px;background:rgba(255,255,255,.12);color:var(--accent-lt);font-size:.65rem;padding:3px 8px;border-radius:3px;letter-spacing:.06em">СКОРО</span>
-    <span class="prod-num">04</span>
-    <h3>Воркбук «Архитектура моей жизни»</h3>
-    <p class="prod-format" style="font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px">70+ страниц · Год</p>
-    <p style="color:var(--accent-lt)">Диагностика, ценности, квартальные циклы, 52 еженедельных шаблона.</p>
-    <div class="prod-price" style="color:var(--accent-lt)">Скоро</div>
-    <a href="https://t.me/in_amora" class="btn btn-outline" target="_blank" rel="noopener" style="display:block;text-align:center;pointer-events:all;opacity:.85">Следить в Telegram</a>
-  </div>
-</div>
-</section>
-
-<!-- BUNDLE -->
-<div class="bundle">
-  <h3>Или возьмите всё сразу</h3>
-  <p>3 продукта = единая система</p>
-  <div class="bundle-items">
-    <span class="bundle-item">Планер энергетического баланса</span>
-    <span class="bundle-item">Книга «Жизнь в ресурсе»</span>
-    <span class="bundle-item">Воркбук «Архитектура моей жизни»</span>
-  </div>
-  <!--
-  <div class="bundle-prices">
-    <span class="bundle-old">3 770 ₽</span>
-    <span class="bundle-new">2 990 ₽</span>
-    <span class="bundle-save">экономия 780 ₽</span>
-  </div>
-  <a href="#" class="btn">Купить комплект →</a>
-  -->
-  <div class="prod-price" style="color:var(--accent-lt)">Скоро</div>
-</div>
+<section class="editorial-products" id="products">
+<div class="container">
+<div class="editorial-blog-head"><div><div class="section-label">Самоорганизация</div><h2>Мои продукты</h2></div><a href="products/index.html" class="editorial-all">Все продукты →</a></div>
+<p class="ep-intro">Инструменты, которые я создаю для себя и для тех, кто хочет лучше понимать себя и организовывать жизнь по-своему.</p>
+<div class="ep-grid">
+<article class="ep-card"><div class="ep-format">PDF · Google Sheets · Приложение</div><h3>Дневник энергии и привычек</h3><p>Наблюдайте за своей энергией, замечайте, что наполняет и истощает, и находите привычки, которые подходят именно вам.</p><div class="ep-bottom"><span>Готовится к запуску</span><a href="products/planer.html">Подробнее →</a></div></article>
+<article class="ep-card"><div class="ep-format">PDF для печати</div><h3>Планер энергетического баланса</h3><p>Простой способ начать наблюдать за своей энергией в течение дня. Лайт-версия дневника для тех, кто предпочитает бумагу.</p><div class="ep-bottom"><span>Бесплатная версия · готовится</span><a href="products/free/planer.html">Подробнее →</a></div></article>
+</div></div></section>
 
 <!-- RESULTS -->
 <section class="results">
