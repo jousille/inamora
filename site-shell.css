@@ -23,3 +23,14 @@ nav.nav .burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45de
 #mobile-menu{display:none;flex-direction:column;background:#3D2E2E;padding:12px 24px 16px;position:sticky;top:56px;z-index:99;width:100%;}
 #mobile-menu a{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:.85rem;}
 @media(max-width:640px){nav.nav .nav-links,nav.nav .social-icons{display:none;}nav.nav .burger{display:flex;}#mobile-menu.open{display:flex;}}
+
+/* Normalize inherited footer metrics across page templates. */
+footer.footer,footer.footer *{box-sizing:border-box;}
+footer.footer{font-size:16px;line-height:1.7;text-align:left;margin:0;}
+footer.footer .footer-inner{padding:0;}
+footer.footer .footer-inner>div:first-child{min-height:24px;align-items:center;}
+footer.footer .footer-nav{margin:0;padding:0;align-items:center;line-height:1.5;}
+footer.footer .footer-nav a{display:block;margin:0;padding:0;line-height:1.5;}
+footer.footer .social-icons{margin:0;padding:0;min-height:24px;}
+footer.footer .social-icon svg{display:block;}
+footer.footer .footer-copy{margin:12px 0 0;padding:0;line-height:1.5;}
