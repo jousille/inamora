@@ -893,6 +893,20 @@ section .container { padding: 0; }
 .ep-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;color:#795959;}
 .ep-bottom a{color:#3D2E2E;text-decoration:underline;text-underline-offset:4px;}
 @media(max-width:700px){.ep-grid{grid-template-columns:1fr;gap:16px;}}
+.editorial-about,.editorial-social{font-family:'Onest',sans-serif;color:#3D2E2E;padding:clamp(42px,6vw,76px) var(--pad);}
+.editorial-about{background:#FBF7F7;}
+.editorial-about .container,.editorial-social .container{max-width:1200px;}
+.ea-grid{display:grid;grid-template-columns:minmax(180px,280px) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,64px);}
+.ea-photo{aspect-ratio:4/5;border-radius:var(--r-lg);background:#EDD8D8;display:grid;place-items:center;color:#B58E8E;font-family:'Prata',Georgia,serif;font-size:3rem;}
+.editorial-about h2,.editorial-social h2{font-family:'Prata',Georgia,serif;font-size:clamp(1.4rem,2.2vw,1.85rem);font-weight:400;color:#3D2E2E;margin:0 0 20px;}
+.editorial-about .section-label,.editorial-social .section-label{font-family:'Onest',sans-serif;color:#795959;}
+.editorial-about p,.editorial-social p{font-size:.95rem;line-height:1.8;color:#604949;max-width:650px;margin:0 0 16px;}
+.editorial-social{background:#F5ECEC;text-align:center;}
+.editorial-social p{margin:0 auto 24px;}
+.es-primary{display:inline-block;background:#3D2E2E;color:#FBF7F7;padding:13px 24px;border-radius:var(--r-md);font-size:.9rem;}
+.es-links{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;margin-top:24px;font-size:.85rem;}
+.es-links a{color:#604949;text-decoration:underline;text-underline-offset:4px;}
+@media(max-width:700px){.ea-grid{grid-template-columns:1fr;}.ea-photo{max-width:220px;}}
 </style>
 </head>
 <body>
@@ -967,104 +981,10 @@ section .container { padding: 0; }
 <article class="ep-card"><div class="ep-format">PDF для печати</div><h3>Планер энергетического баланса</h3><p>Простой способ начать наблюдать за своей энергией в течение дня. Лайт-версия дневника для тех, кто предпочитает бумагу.</p><div class="ep-bottom"><span>Бесплатная версия · готовится</span><a href="products/free/planer.html">Подробнее →</a></div></article>
 </div></div></section>
 
-<!-- RESULTS -->
-<section class="results">
-  <div class="container">
-    <div class="section-label">результаты</div>
-    <h2>Как изменится ваша жизнь</h2>
-    <div class="results-grid">
-      <div class="result-card">
-        <h4>Ясность в голове</h4>
-        <p>Вы понимаете, что забирает вашу энергию, и можете это изменить.</p>
-      </div>
-      <div class="result-card">
-        <h4>Отдых без чувства вины</h4>
-        <p>Восстановление становится частью системы, а не наградой за всё сделанное.</p>
-      </div>
-      <div class="result-card">
-        <h4>Нет лишних обязательств</h4>
-        <p>Вы научились говорить «нет» без конфликтов и чувства вины.</p>
-      </div>
-      <div class="result-card">
-        <h4>Год с ориентирами</h4>
-        <p>Первый год, который вы проживёте осознанно, а не как получится.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section class="reviews">
-  <div class="container">
-    <div class="section-label">отзывы</div>
-    <h2>Те, кто уже в ресурсе</h2>
-    <div class="reviews-grid">
-      <div class="review-card">
-        <div class="review-header">
-          <div class="review-avatar">А</div>
-          <div>
-            <div class="review-name">Анна, 31 год</div>
-            <div class="review-tag">планер</div>
-          </div>
-        </div>
-        <div class="review-stars">★★★★★</div>
-        <p class="review-text">Никогда не думала, что таблица может изменить мой день. Теперь вижу, почему вечером нет сил, и знаю, что с этим делать.</p>
-      </div>
-      <div class="review-card">
-        <div class="review-header">
-          <div class="review-avatar">М</div>
-          <div>
-            <div class="review-name">Маша, 28 лет</div>
-            <div class="review-tag">планер</div>
-          </div>
-        </div>
-        <div class="review-stars">★★★★★</div>
-        <p class="review-text">Впервые за несколько лет я вижу, что меня радует по-настоящему, а что вытягивает силы. И не абстрактно, а конкретно, потому что начала всё записывать.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq">
-  <div class="container">
-    <div class="section-label">вопросы</div>
-    <h2>Частые вопросы</h2>
-    <div class="faq-list">
-      <div class="faq-item">
-        <button class="faq-q">С чего начать, если никогда не вела планеры?<span class="faq-chevron">▾</span></button>
-        <div class="faq-a">С планера. Записывайте дела и ставьте оценку энергии от -10 до +5. Больше ничего не нужно уметь. Инструкция внутри файла.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Планер – это Excel?<span class="faq-chevron">▾</span></button>
-        <div class="faq-a">Google Таблица. Работает в браузере и на телефоне, ничего не нужно устанавливать. Ссылка приходит сразу после оплаты.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Книгу можно читать без планера?<span class="faq-chevron">▾</span></button>
-        <div class="faq-a">Да. Но с данными планера за неделю — вы получите от неё в десять раз больше, потому что будете работать со своими реальными паттернами.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Как получить продукт после оплаты?<span class="faq-chevron">▾</span></button>
-        <div class="faq-a">Сразу автоматически — на email или в Telegram. Доступ навсегда. Если что-то не пришло — напишите в @in.a.mora.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- AUTHOR -->
-<section class="author">
-  <div class="container">
-    <div class="section-label">об авторе</div>
-    <div class="author-inner">
-      <div class="author-avatar">ЮИ</div>
-      <div class="author-content">
-        <h3>Юля Инамора</h3>
-        <p>Life-архитектор. Несколько лет назад поняла, что устаю не столько от количества дел и событий, сколько от их качества. Начала записывать, анализировать и строить систему. Сначала для себя, а потом – для вас.</p>
-        <a href="https://t.me/in.a.mora" class="author-tg">✈ @in.a.mora в Telegram</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="editorial-about" id="about"><div class="container"><div class="ea-grid"><div class="ea-photo"><span>ЮИ</span></div><div><div class="section-label">Об авторе</div><h2>Юля Инамора</h2><p>Мне интересно, как устроена наша повседневная жизнь: что мы выбираем, на что тратим силы, чем окружаем себя и от чего готовы отказаться.</p><p>Здесь я делюсь наблюдениями, личным опытом и инструментами, которые помогают мне организовывать жизнь. Не ради идеального распорядка, а ради возможности жить по-своему.</p></div></div></div></section>
+<!-- SOCIAL -->
+<section class="editorial-social"><div class="container"><div class="section-label">Остаёмся на связи</div><h2>За пределами сайта</h2><p>В Telegram – «Дневник Синички»: заметки о повседневности, мысли и то, что не всегда становится большой статьёй.</p><a class="es-primary" href="https://t.me/in_amora" target="_blank" rel="noopener">Читать в Telegram →</a><div class="es-links"><a href="https://www.instagram.com/in.a.mora/" target="_blank" rel="noopener">Instagram</a><a href="https://dzen.ru/inamora" target="_blank" rel="noopener">Дзен</a><a href="https://vk.com/inamora" target="_blank" rel="noopener">ВКонтакте</a></div></div></section>
 
 <!-- FOOTER -->
 <footer class="footer"><div class="footer-inner">
