@@ -34,3 +34,12 @@ footer.footer .footer-nav a{display:block;margin:0;padding:0;line-height:1.5;}
 footer.footer .social-icons{margin:0;padding:0;min-height:24px;}
 footer.footer .social-icon svg{display:block;}
 footer.footer .footer-copy{margin:12px 0 0;padding:0;line-height:1.5;}
+
+/* Equal optical icon size and accessible hit areas. */
+nav.nav .social-icons,footer.footer .social-icons{gap:4px;}
+nav.nav .social-icon,footer.footer .social-icon{width:28px;height:32px;line-height:1;border-radius:4px;}
+nav.nav .social-icon svg,footer.footer .social-icon svg{display:block;width:21px;height:21px;flex:none;}
+nav.nav .social-icon[aria-label="Одноклассники"] svg,footer.footer .social-icon[aria-label="Одноклассники"] svg{width:18px;height:18px;}
+nav.nav .social-icon[aria-label="Дзен"] svg,footer.footer .social-icon[aria-label="Дзен"] svg{width:20px;height:20px;}
+nav.nav .social-icon:focus-visible,footer.footer .social-icon:focus-visible{outline:2px solid #D4B8B8;outline-offset:2px;}
+@media(max-width:640px){footer.footer .social-icon{width:44px;height:44px;}footer.footer .social-icons{gap:0;}}
