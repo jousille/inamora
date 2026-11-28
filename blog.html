@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Блог – Юля Инамора</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 /* ── CSS VARIABLES ── */
 :root {
@@ -18,8 +18,8 @@
   --lighter:  #FBF7F7;
   --white:    #FFFFFF;
 
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans:  'Jost', system-ui, sans-serif;
+  --serif: 'Prata', Georgia, serif;
+  --sans:  'Onest', system-ui, sans-serif;
 
   --r-sm: 6px;
   --r-md: 10px;
@@ -894,6 +894,25 @@ section .container { padding: 0; }
   .prod-grid { grid-template-columns: 1fr; }
 }
 
+/* Editorial blog */
+body{font-weight:400;}
+h1,h2,h3,.nav-logo{font-weight:400;}
+.page-hero{background:#F5ECEC;color:#3D2E2E;padding:clamp(36px,5vw,64px) var(--pad);text-align:center;border-bottom:1px solid #D4B8B8;}
+.page-hero h1{font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,2.8rem);font-style:normal;font-weight:400;color:#3D2E2E;margin:12px 0 16px;}
+.page-hero p{color:#604949;font-weight:400;max-width:600px;margin:0 auto;font-size:.95rem;}
+.page-hero .label{color:#795959;font-size:.7rem;letter-spacing:.12em;}
+section .container{max-width:1200px;}
+.blog-grid{gap:36px 24px;}
+.blog-card{background:transparent;border:0;border-radius:0;box-shadow:none;}
+.blog-cover{height:auto;aspect-ratio:3/2;border-radius:var(--r-md);}
+.blog-cover-label{display:none;}
+.blog-body{padding:16px 0 0;}
+.blog-title{font-size:clamp(1rem,1.5vw,1.25rem);font-weight:400;line-height:1.5;}
+.blog-tag,.blog-date,.blog-read,.blog-time{color:#795959;}
+.blog-excerpt{font-size:.83rem;line-height:1.65;}
+.filter-tag{background:#FBF7F7;border-radius:var(--r-md);padding:9px 14px;}
+.filter-tag.active{background:#3D2E2E;color:#FBF7F7;}
+@media(max-width:640px){.blog-title{font-size:1.2rem;}.blog-grid{gap:30px;}}
 </style>
 </head>
 <body>
@@ -911,9 +930,9 @@ section .container { padding: 0; }
 
 <header class="page-hero">
   <div class="page-hero-inner">
-    <span class="label">статьи</span>
-    <h1>Про life-архитектуру</h1>
-    <p>Без мотивации и коучинговой воды - только то, что реально работает</p>
+    <span class="label">Lifestyle · Самоорганизация</span>
+    <h1>Блог</h1>
+    <p>О повседневной жизни, привычках, личном пространстве и искусстве жить по-своему.</p>
   </div>
 </header>
 
