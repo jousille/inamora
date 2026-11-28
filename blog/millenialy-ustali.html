@@ -191,6 +191,7 @@ body{font-weight:400;}
 .related-body{padding:20px;}
 .related-title{font-size:1rem;line-height:1.5;}
 @media(max-width:640px){.article-cover{margin-bottom:28px;}.article-body p{font-size:.95rem;}.pull-quote,.article-callout,.closing-block,.phrases-block{padding:20px;}.product-teaser{text-align:left;align-items:flex-start;}}
+.related-cover{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;}.related-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}.related-body{display:flex;flex:1;flex-direction:column;gap:8px;}.related-tag{color:#795959;}.related-read{font-size:.78rem;color:#795959;margin-top:auto;padding-top:8px;}.share-btn{font-family:var(--sans);line-height:1.5;}.share-btn:focus-visible{outline:2px solid #795959;outline-offset:3px;}#share-status{font-size:.75rem;}@media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
 </style>
 <link rel="stylesheet" href="../site-shell.css">
 <script defer src="../site-shell.js"></script>
@@ -388,8 +389,8 @@ body{font-weight:400;}
 
       <div class="article-share">
         <span>Поделиться:</span>
-        <span class="share-btn" onclick="navigator.clipboard?.writeText(location.href);this.textContent='Скопировано ✓'" style="cursor:pointer">Скопировать ссылку</span>
-        <a href="#" class="share-btn" id="tg-share" target="_blank">Telegram</a>
+        <button type="button" class="share-btn" id="copy-share">Скопировать ссылку</button><span id="share-status" role="status" aria-live="polite"></span>
+        <a href="#" class="share-btn" id="tg-share" target="_blank" rel="noopener noreferrer">Telegram</a>
       </div>
     </main>
 <aside data-article-sidebar aria-label="Продукты и Telegram"></aside>
@@ -404,15 +405,9 @@ body{font-weight:400;}
     <span style="font-size:.65rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.5rem;display:block">читайте также</span>
     <h2>Похожие статьи</h2>
     <div class="related-grid">
-      <a href="ustalost-bez-prichiny.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">Усталость без причины – это миф</div></div>
-      </a>
-      <a href="10-veschey-otdykh.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">10 вещей, которые мешают нам отдыхать</div></div>
-      </a>
-      <a href="ustalost-ili-vygoranie.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">Усталость или выгорание: как отличить одно от другого</div></div>
-      </a>
+      <a href="ustalost-bez-prichiny.html" class="related-card"><img class="related-cover" src="images/ustalost-bez-prichiny.jpg" alt="" loading="lazy" width="600" height="400"><div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">Усталость без причины – миф</div><span class="related-read">Читать →</span></div></a>
+      <a href="10-veschey-otdykh.html" class="related-card"><img class="related-cover" src="images/10-veschey-otdykh.jpg" alt="" loading="lazy" width="600" height="400"><div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">10 вещей, которые ошибочно считают отдыхом</div><span class="related-read">Читать →</span></div></a>
+      <a href="ustalost-ili-vygoranie.html" class="related-card"><img class="related-cover" src="images/ustalost-ili-vygoranie.jpg" alt="" loading="lazy" width="600" height="400"><div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">3 вопроса, которые помогут понять – это усталость или выгорание</div><span class="related-read">Читать →</span></div></a>
     </div>
   </div>
 </section>
@@ -455,6 +450,9 @@ body{font-weight:400;}
 })();
 var tgShare=document.getElementById('tg-share');
 if(tgShare){tgShare.href='https://t.me/share/url?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent('Миллениалы устали. Но почему мы всё ещё пытаемся заслужить отдых?');}
+</script>
+<script>
+document.getElementById('copy-share')?.addEventListener('click',async function(){const status=document.getElementById('share-status');try{await navigator.clipboard.writeText(location.href);status.textContent='Ссылка скопирована';}catch(e){status.textContent='Не удалось скопировать. Скопируйте адрес из строки браузера.';}});
 </script>
 </body>
 </html>
