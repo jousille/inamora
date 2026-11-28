@@ -1,0 +1,8 @@
+(()=>{const root=new URL('.',document.currentScript.src);
+const cards=[
+{label:'PDF · Google Sheets · приложение',title:'Дневник энергии и привычек',description:'Узнайте, куда уходят ваши силы и какие привычки помогают их восстановить.',status:'Готовится к запуску',url:'products/planer.html',cta:'Подробнее →',kind:'primary'},
+{label:'Бесплатно · PDF для печати',title:'Планер энергетического баланса',description:'Начните наблюдать за своей энергией в течение дня.',status:'PDF готовится',url:'products/free/planer.html',cta:'Подробнее →',kind:'free'},
+{label:'Telegram',title:'Дневник Синички',description:'Мой личный канал о жизни в её разных проявлениях.',url:'https://t.me/in_amora',cta:'Подписаться →',kind:'social'}];
+function render(){const host=document.querySelector('[data-article-sidebar]');if(!host)return;const heading=document.createElement('div');heading.className='as-heading';heading.textContent='Мои продукты';host.replaceChildren(heading);for(const c of cards){const card=document.createElement('section');card.className='as-card as-'+c.kind;for(const [tag,cls,value] of [['div','as-label',c.label],['h3','as-title',c.title],['p','as-description',c.description],['div','as-status',c.status]]){if(!value)continue;const e=document.createElement(tag);e.className=cls;e.textContent=value;card.append(e);}const a=document.createElement('a');a.className='as-button';a.href=new URL(c.url,root).href;a.textContent=c.cta;if(c.kind==='social'){a.target='_blank';a.rel='noopener';}card.append(a);host.append(card);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
+})();
