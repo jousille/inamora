@@ -183,3 +183,7 @@ body{font-weight:400;}
 .related-title{font-size:1rem;line-height:1.5;}
 @media(max-width:640px){.article-cover{margin-bottom:28px;}.article-body p{font-size:.95rem;}.pull-quote,.article-callout,.closing-block,.phrases-block{padding:20px;}.product-teaser{text-align:left;align-items:flex-start;}}
 .related-cover{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;}.related-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}.related-body{display:flex;flex:1;flex-direction:column;gap:8px;}.related-tag{color:#795959;}.related-read{font-size:.78rem;color:#795959;margin-top:auto;padding-top:8px;}.share-btn{font-family:var(--sans);line-height:1.5;}.share-btn:focus-visible{outline:2px solid #795959;outline-offset:3px;}#share-status{font-size:.75rem;}@media(max-width:640px){.related-grid{grid-template-columns:1fr;}}
+
+/* Article covers: never overlay legacy emoji placeholders. */
+.article-cover > span:where([style*="z-index"]) { display: none !important; }
+.article-cover > .article-cover-emoji, .article-cover > .cover-emoji { display: none !important; }
