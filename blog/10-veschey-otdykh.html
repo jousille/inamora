@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>10 вещей, которые ошибочно считают отдыхом — Юля Инамора</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 
 :root {
   --dark:#3D2E2E;--dark-mid:#6B4E4E;--accent:#B58E8E;--accent-lt:#D4B8B8;
   --mid:#EDD8D8;--light:#F5ECEC;--lighter:#FBF7F7;--white:#FFFFFF;
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
+  --serif:'Prata',Georgia,serif;--sans:'Onest',system-ui,sans-serif;
   --r-sm:6px;--r-md:10px;--r-lg:16px;--max:1100px;--pad:clamp(20px,5vw,80px);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -290,6 +290,11 @@ section{padding:clamp(40px,7vw,80px) var(--pad)}
 .blog-cover-img{transition:opacity .3s}
 
 </style>
+<link rel="stylesheet" href="../site-shell.css">
+<script defer src="../site-shell.js"></script>
+<link rel="stylesheet" href="../article.css">
+<link rel="stylesheet" href="../article-sidebar.css">
+<script defer src="../article-sidebar.js"></script>
 </head>
 <body>
 <div style="position:sticky;top:0;z-index:100"><nav class="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">Юля Инамора</a><div class="nav-links"><a href="../index.html">Главная</a><a href="../products/index.html">Купить</a><a href="../blog.html" class="active">Блог</a><a href="../products/free/index.html">Бесплатно</a></div><div class="social-icons">
@@ -313,7 +318,7 @@ section{padding:clamp(40px,7vw,80px) var(--pad)}
     <main class="article-main">
       <div class="article-header">
         <div class="article-meta">
-          <span class="article-tag">Энергия и ресурс</span>
+          <span class="article-tag">Энергия и привычки</span>
           <span class="article-dot">·</span>
           <span class="article-date">22 мая 2025</span>
           <span class="article-dot">·</span>
@@ -321,12 +326,10 @@ section{padding:clamp(40px,7vw,80px) var(--pad)}
         </div>
         <h1 class="article-title">10 вещей, которые ошибочно считают отдыхом</h1>
       </div>
-      <div class="article-cover" style="background:#EDD8D8">
-        <img src="../images/blog/10-veschey-otdykh.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0" onerror="this.style.opacity=0" class="blog-cover-img">
-        <div class="article-cover-grad"></div>
-        ☕
-        <span style="position:absolute;bottom:12px;right:12px;font-size:.65rem;color:rgba(255,255,255,.5);background:rgba(0,0,0,.3);padding:3px 8px;border-radius:3px">Юля Инамора</span>
+      <div class="article-cover">
+        <img src="images/10-veschey-otdykh.jpg" alt="" onerror="this.style.display='none'">
       </div>
+
       <div class="article-body">
 <p>В эпоху бешеного ритма жизни даже отдых мы умудряемся превращать в обязательства или иллюзию восстановления. Часто то, что кажется отдыхом, на самом деле не помогает восстановить силы, а только усиливает усталость. Вот список из 10 «ловушек отдыха», которые мешают вам по-настоящему расслабиться.</p>
 
@@ -353,52 +356,14 @@ section{padding:clamp(40px,7vw,80px) var(--pad)}
         <a href="#" class="share-btn" target="_blank" id="tg-share">Telegram</a>
       </div>
     </main>
-    <aside class="article-sidebar">
-  <div class="sidebar-card" style="background:#F5ECEC;border-color:#D4B8B8">
-    <p style="font-size:.65rem;color:#B58E8E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Бесплатно · PDF для печати</p>
-    <h4>Планер энергетического баланса</h4>
-    <p>Распечатайте и заполняйте от руки. 28 дней наблюдений.</p>
-    <div class="sidebar-price" style="color:#B58E8E">Бесплатно</div>
-    <a href="../products/free/planer.html" class="btn btn-outline" style="width:100%;text-align:center;display:block">Скачать PDF</a>
-  </div>
-  <div class="sidebar-card" style="background:#FBF7F7;border-color:#D4B8B8;border-width:1.5px;border-style:solid">
-    <p style="font-size:.65rem;color:#B58E8E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Google Таблица · 490 ₽</p>
-    <h4>Планер энергетического баланса</h4>
-    <p>Вампиры и доноры автоматически. Работает с телефона.</p>
-    <div class="sidebar-price">490 ₽</div>
-    <a href="../products/planer.html#google" class="btn" style="width:100%;text-align:center;display:block">Купить</a>
-  </div>
-  <div class="sidebar-card" style="background:#EDD8D8;border-color:#D4B8B8;opacity:.7">
-    <p style="font-size:.65rem;color:#6B4E4E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Скоро · PDF · ~80 страниц</p>
-    <h4>Книга «Жизнь в ресурсе»</h4>
-    <p>Скрипты «нет», антикризисный протокол, 50 доноров энергии.</p>
-    <div class="sidebar-price" style="color:#6B4E4E">Скоро</div>
-    <a href="https://t.me/in.a.mora" class="btn btn-outline" target="_blank" rel="noopener" style="width:100%;text-align:center;display:block">✈ Telegram</a>
-  </div>
-</aside>
+    <aside data-article-sidebar aria-label="Продукты и Telegram"></aside>
   </div>
 </div>
 <section class="related"><div class="container">
   <span class="label">читайте также</span>
   <h2>Похожие статьи</h2>
-  <div class="related-grid"><a href="work-life-balance.html" class="related-card">
-  <div class="related-body"><div class="related-tag">Энергия и ресурс</div><div class="related-title">Что не так с work-life balance?</div></div>
-</a><a href="lyubov-k-sebe.html" class="related-card">
-  <div class="related-body"><div class="related-tag">Личность</div><div class="related-title">Любовь к себе: модный тренд?</div></div>
-</a><a href="5-prichin.html" class="related-card">
-  <div class="related-body"><div class="related-tag">Личность</div><div class="related-title">5 причин не переживать из-за чужого мнения</div></div>
-</a></div>
+  <div class="related-grid"><a href="work-life-balance.html" class="related-card"><img class="related-cover" src="images/work-life-balance.jpg" alt="" loading="lazy"><div class="related-body"><div class="related-tag">Самоорганизация</div><div class="related-title">Что не так с work-life balance?</div><span class="related-read">Читать →</span></div></a><a href="lyubov-k-sebe.html" class="related-card"><img class="related-cover" src="images/lyubov-k-sebe.jpg" alt="" loading="lazy"><div class="related-body"><div class="related-tag">Личность</div><div class="related-title">Любовь к себе: модный тренд или реальный путь к счастью?</div><span class="related-read">Читать →</span></div></a><a href="5-prichin.html" class="related-card"><img class="related-cover" src="images/5-prichin.jpg" alt="" loading="lazy"><div class="related-body"><div class="related-tag">Личность</div><div class="related-title">5 причин не переживать из-за чужого мнения</div><span class="related-read">Читать →</span></div></a></div>
 </div></section>
-<div class="article-cta" style="padding:clamp(32px,5vw,56px) var(--pad);background:var(--dark);text-align:center">
-  <h3 style="color:var(--lighter);font-style:italic;font-weight:400;margin-bottom:6px">Хотите пойти дальше?</h3>
-  <p style="color:var(--accent-lt);font-size:.88rem;margin-bottom:20px">Инструменты, которые помогут разобраться с вашей энергией</p>
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Планер</strong>28 дней · 490 ₽</div>
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Книга</strong>PDF · 1 290 ₽</div>
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Воркбук</strong>Год · Скоро</div>
-  </div>
-  <a href="../index.html#products" style="display:inline-block;background:var(--accent);color:var(--dark);font-size:.85rem;font-weight:500;padding:13px 28px;border-radius:var(--r-sm)">Выбрать продукт →</a>
-</div>
 <footer class="footer"><div class="footer-inner">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
     <nav class="footer-nav">
