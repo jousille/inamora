@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Почему после генеральной уборки через 3 дня снова бардак? — Юля Инамора</title>
+<title>Почему после генеральной уборки через 3 дня снова бардак? – Юля Инамора</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
   --dark:#3D2E2E;--dark-mid:#6B4E4E;--accent:#B58E8E;--accent-lt:#D4B8B8;
   --mid:#EDD8D8;--light:#F5ECEC;--lighter:#FBF7F7;--white:#FFFFFF;
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
+  --serif:'Prata',Georgia,serif;--sans:'Onest',system-ui,sans-serif;
   --r-sm:6px;--r-md:10px;--r-lg:16px;--max:1100px;--pad:clamp(20px,5vw,80px);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -131,6 +131,9 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.2}
 </style>
 <link rel="stylesheet" href="../site-shell.css">
 <script defer src="../site-shell.js"></script>
+<link rel="stylesheet" href="../article.css">
+<link rel="stylesheet" href="../article-sidebar.css">
+<script defer src="../article-sidebar.js"></script>
 </head>
 <body>
 
@@ -198,7 +201,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.2}
           </div>
         </div>
 
-        <p>Если у вас дома куча одежды, большую часть которой вы даже не носите, косметика, которую не использовали два года, много посуды, комплектов постельного белья и других вещей «на всякий случай» или потому что кто-то когда-то подарил — то как бы красиво вы это всё ни сложили, бардак вернётся.</p>
+        <p>Если у вас дома куча одежды, большую часть которой вы даже не носите, косметика, которую не использовали два года, много посуды, комплектов постельного белья и других вещей «на всякий случай» или потому что кто-то когда-то подарил – то как бы красиво вы это всё ни сложили, бардак вернётся.</p>
 
         <div class="article-callout">
           <p>Не решается главная проблема: у вас слишком много вещей, которые нужно обслуживать.</p>
@@ -215,29 +218,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.2}
       </div>
     </main>
 
-    <aside class="article-sidebar">
-      <div class="sidebar-card">
-        <p style="font-size:.65rem;color:#B58E8E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Бесплатно · PDF для печати</p>
-        <h4>Планер энергетического баланса</h4>
-        <p>Распечатайте и заполняйте от руки. 28 дней наблюдений.</p>
-        <div class="sidebar-price" style="color:#B58E8E">Бесплатно</div>
-        <a href="../products/free/planer.html" style="display:block;width:100%;text-align:center;border:1px solid var(--accent);background:transparent;color:var(--accent);font-size:.85rem;font-weight:500;padding:13px 0;border-radius:var(--r-sm);box-sizing:border-box">Скачать PDF ↓</a>
-      </div>
-      <div class="sidebar-card" style="background:var(--light);border-color:var(--accent)">
-        <p style="font-size:.65rem;color:#B58E8E;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Google Таблица · 490 ₽</p>
-        <h4>Планер энергетического баланса</h4>
-        <p>Вампиры и доноры автоматически. Работает с телефона.</p>
-        <div class="sidebar-price">490 ₽</div>
-        <a href="../products/planer.html#google" class="btn" style="width:100%;text-align:center;display:block">Купить</a>
-      </div>
-      <div class="sidebar-card" style="background:#3D2E2E;border:1px solid #3D2E2E">
-        <p style="font-size:.65rem;color:#D4B8B8;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Скоро · PDF · ~80 страниц</p>
-        <h4 style="color:#FBF7F7">Книга «Жизнь в ресурсе»</h4>
-        <p style="color:#D4B8B8">Скрипты «нет», антикризисный протокол, 50 доноров энергии.</p>
-        <div class="sidebar-price" style="color:#EDD8D8">Скоро</div>
-        <a href="https://t.me/in_amora" target="_blank" rel="noopener" style="display:block;width:100%;text-align:center;border:1.5px dashed #B58E8E;background:transparent;color:#D4B8B8;font-size:.85rem;font-weight:500;padding:11px 0;border-radius:var(--r-sm);box-sizing:border-box">✈ Telegram</a>
-      </div>
-    </aside>
+    <aside data-article-sidebar aria-label="Продукты и Telegram"></aside>
 
   </div>
 </div>
@@ -247,29 +228,12 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.2}
     <span class="label">читайте также</span>
     <h2>Похожие статьи</h2>
     <div class="related-grid">
-      <a href="10-veschey-otdykh.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Энергия и ресурс</div><div class="related-title">10 вещей, которые ошибочно считают отдыхом</div></div>
-      </a>
-      <a href="5-tipov-vampirov.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Окружение</div><div class="related-title">5 типов людей, которые высасывают из вас энергию</div></div>
-      </a>
-      <a href="lyubov-k-sebe.html" class="related-card">
-        <div class="related-body"><div class="related-tag">Личность</div><div class="related-title">Любовь к себе: модный тренд или реальный путь к счастью?</div></div>
-      </a>
+      <a href="10-veschey-otdykh.html" class="related-card"><img class="related-cover" src="images/10-veschey-otdykh.jpg" alt="" loading="lazy"><div class="related-body"><div class="related-tag">Энергия и привычки</div><div class="related-title">10 вещей, которые ошибочно считают отдыхом</div><span class="related-read">Читать →</span></div></a>
+      <a href="5-tipov-vampirov.html" class="related-card"><img class="related-cover" src="images/5-tipov-vampirov.jpg" alt="" loading="lazy"><div class="related-body"><div class="related-tag">Отношения</div><div class="related-title">5 типов людей, которые высасывают из вас энергию</div><span class="related-read">Читать →</span></div></a>
+      <a href="lyubov-k-sebe.html" class="related-card"><img class="related-cover" src="images/lyubov-k-sebe.jpg" alt="" loading="lazy"><div class="related-body"><div class="related-tag">Личность</div><div class="related-title">Любовь к себе: модный тренд или реальный путь к счастью?</div><span class="related-read">Читать →</span></div></a>
     </div>
   </div>
 </section>
-
-<div class="cta-section" style="padding:clamp(32px,5vw,56px) var(--pad);background:var(--dark);text-align:center">
-  <h3 style="color:var(--lighter);font-style:italic;font-weight:400;margin-bottom:6px">Хотите пойти дальше?</h3>
-  <p style="color:var(--accent-lt);font-size:.88rem;margin-bottom:20px">Инструменты, которые помогут разобраться с вашей энергией</p>
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Планер</strong>28 дней · 490 ₽</div>
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Книга</strong>Скоро</div>
-    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(181,142,142,.25);border-radius:var(--r-sm);padding:8px 16px;font-size:.8rem;color:var(--accent-lt)"><strong style="color:var(--lighter);display:block;font-family:var(--serif);font-size:1rem">Воркбук</strong>Скоро</div>
-  </div>
-  <a href="../index.html#products" style="display:inline-block;background:var(--accent);color:var(--dark);font-size:.85rem;font-weight:500;padding:13px 28px;border-radius:var(--r-sm)">Выбрать продукт →</a>
-</div>
 
 <footer class="footer"><div class="footer-inner">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
