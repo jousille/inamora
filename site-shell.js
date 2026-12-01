@@ -26,3 +26,24 @@ if(!reduced.matches&&'IntersectionObserver'in window){const observer=new Interse
   }
   window.ym(id, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false});
 })();
+
+/* Conversion goals */
+(()=> {
+  if (!['inamora.ru','www.inamora.ru'].includes(location.hostname)) return;
+  const goal = name => { if (typeof window.ym === 'function') window.ym(53428585,'reachGoal',name); };
+  const path = location.pathname;
+  if (path === '/products/planer.html') goal('view_energy_diary');
+  if (path === '/products/free/planer.html') goal('view_free_diary');
+  const social = new Set(['t.me','telegram.me','vk.com','ok.ru','dzen.ru','max.ru','inamora.livejournal.com','threads.net','threads.com','instagram.com']);
+  document.addEventListener('click', event => {
+    const a = event.target.closest?.('a[href]');
+    if (!a) return;
+    const url = new URL(a.href,location.href);
+    if (path.startsWith('/blog/') && ['inamora.ru','www.inamora.ru'].includes(url.hostname) && url.pathname.startsWith('/products/')) goal('article_to_product');
+    if (social.has(url.hostname.replace(/^www\./,''))) goal('social_click');
+  });
+  document.addEventListener('click', event => {
+    if (event.target.closest?.('[data-metrica-goal="product_interest"]')) goal('product_interest');
+  });
+  document.addEventListener('inamora:calculator-complete', () => goal('calculator_complete'));
+})();
