@@ -45,3 +45,10 @@ nav.nav .social-icon:focus-visible,footer.footer .social-icon:focus-visible{outl
 @media(max-width:640px){footer.footer .social-icon{width:44px;height:44px;}footer.footer .social-icons{gap:0;}}
 
 nav.nav .social-icon[aria-label="Одноклассники"] svg,footer.footer .social-icon[aria-label="Одноклассники"] svg{width:20px;height:20px;overflow:visible;}
+
+/* Shared spacing below editorial page headers. */
+:root{--editorial-content-gap:clamp(40px,6vw,72px)}
+.product-store .store-intro{margin-bottom:0!important}
+.product-store .store-list,.diary-page .diary-hero{margin-top:var(--editorial-content-gap)!important;padding:0}
+.page-hero + section:has(.blog-filters){padding-top:var(--editorial-content-gap)!important}
+@media(max-width:700px){:root{--editorial-content-gap:32px}}
