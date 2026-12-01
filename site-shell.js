@@ -8,3 +8,21 @@ const body=document.querySelector('.article-body');let progress;if(body){progres
 let pending=false;function update(){pending=false;top.classList.toggle('is-visible',window.scrollY>500);if(progress){const r=body.getBoundingClientRect();const total=Math.max(1,r.height-window.innerHeight+100);const value=Math.min(1,Math.max(0,(100-r.top)/total));progress.style.transform='scaleX('+value+')';}}function schedule(){if(!pending){pending=true;requestAnimationFrame(update);}}window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);update();
 if(!reduced.matches&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('inamora-revealed');observer.unobserve(e.target);}})},{threshold:0.08});document.querySelectorAll('.editorial-blog,.editorial-products,.editorial-about,.editorial-social,.diary-section,.diary-free,.store-card').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight+20){el.classList.add('inamora-reveal');observer.observe(el);}});document.addEventListener('focusin',e=>{const el=e.target.closest('.inamora-reveal');if(el)el.classList.add('inamora-revealed');});}
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initMotion);else initMotion();})();
+
+/* Yandex Metrica: production only; session recording disabled pending privacy review. */
+(()=> {
+  if (!['inamora.ru','www.inamora.ru'].includes(location.hostname)) return;
+  if (window.__inamoraMetricaInitialized) return;
+  window.__inamoraMetricaInitialized = true;
+  const id = 53428585;
+  window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = window.ym.l || Date.now();
+  const src = 'https://mc.yandex.ru/metrika/tag.js';
+  if (!Array.from(document.scripts).some(s => s.src === src)) {
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = src;
+    document.head.appendChild(script);
+  }
+  window.ym(id, 'init', {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false});
+})();
