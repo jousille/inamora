@@ -14,3 +14,13 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/catalog.test.cjs
+
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Checkout browser tests
+        run: |
+          python3 -m http.server 8080 --bind 127.0.0.1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8080/products/checkout.html >/dev/null && break; sleep 1; done
+          node tests/checkout-browser.cjs
