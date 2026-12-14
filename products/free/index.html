@@ -937,6 +937,20 @@ section .container { padding: 0; }
 .store-intro .store-label{font-size:.7rem;letter-spacing:.12em;color:#795959;margin-bottom:.5rem}.store-intro p{font-weight:400;max-width:600px;margin:0 auto;font-size:.95rem}.store-intro h1{line-height:1.2}</style><style>.product-store .store-intro{margin-bottom:0}.product-store .store-list{padding:0;margin:40px auto 0}@media(max-width:700px){.product-store .store-list{margin-top:28px}}</style><style>.product-store .store-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.product-store .store-card{grid-template-columns:1fr;grid-template-rows:260px 1fr}.product-store .store-art{min-height:0;height:100%}.product-store .store-copy{display:flex;flex-direction:column;align-items:flex-start;align-self:stretch;padding:28px}.product-store .store-status{margin-top:auto;padding-top:20px}.product-store .store-copy h2{font-size:clamp(1.3rem,2vw,1.65rem)}@media(max-width:700px){.product-store .store-list{grid-template-columns:1fr;margin-top:28px}.product-store .store-card{grid-template-rows:230px 1fr}.product-store .store-copy{padding:24px}}</style><style>.store-art:has(img[src="40-lessons-cover.jpg"]){overflow:hidden;min-height:0}.store-art img[src="40-lessons-cover.jpg"]{max-height:200px;width:auto;max-width:100%;object-fit:contain;flex-shrink:1}@media(max-width:700px){.store-art img[src="40-lessons-cover.jpg"]{max-height:170px}}</style>
 <style>.product-store .store-copy > .store-button{margin-top:auto}.product-store .store-copy > p:not(.store-format):not(.store-status){margin-bottom:20px}.product-store .store-copy > .store-status{margin-top:auto;padding-top:0}.product-store .store-copy > .store-status + .store-button{margin-top:0}</style>
 <style>.product-store .guide-art{overflow:hidden;min-height:250px;padding:24px;box-sizing:border-box}.guide-stack-five{position:relative;isolation:isolate;height: min(240px, 48vw);aspect-ratio:0.655;margin:auto;flex:none}.guide-stack-five .guide-sheet{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#FBF7F7;border-radius:3px;box-shadow:0 8px 18px rgba(61,46,46,.18)}.sheet-0{transform:translateX(-46%) rotate(-15deg);z-index:0}.sheet-1{transform:translateX(46%) rotate(15deg);z-index:1}.sheet-2{transform:translateX(-23%) rotate(-8deg);z-index:2}.sheet-3{transform:translateX(23%) rotate(8deg);z-index:3}.sheet-4{transform:rotate(2deg);z-index:4}@media(max-width:700px){.product-store .guide-art{min-height:210px}.guide-stack-five{height:min(190px,48vw)}}</style>
+<style>
+.product-store .store-list{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:24px;max-width:1308px}
+.product-store .store-card{flex:0 0 calc((100% - 48px)/3);max-width:420px;min-width:0;box-sizing:border-box;grid-template-rows:auto 1fr}
+.product-store .store-art{aspect-ratio:4/3;height:auto;min-height:0;box-sizing:border-box;overflow:hidden}
+.product-store .store-copy{padding:24px;min-width:0}
+.product-store .store-copy > .store-button{margin-top:auto}
+.product-store .store-copy > p:not(.store-format):not(.store-status){margin-bottom:20px}
+.product-store .store-copy > .store-status{margin-top:auto}
+.product-store .store-copy > .store-status + .store-button{margin-top:0}
+.product-store .guide-art{min-height:0;container-type:inline-size}
+.product-store .guide-stack-five{height:min(220px,56cqw);max-width:55%;aspect-ratio:.655}
+@media(max-width:1000px){.product-store .store-card{flex-basis:calc((100% - 24px)/2)}}
+@media(max-width:640px){.product-store .store-card{flex-basis:100%}}
+</style>
 </head>
 <body>
 <nav class="nav"><div class="nav-inner">
