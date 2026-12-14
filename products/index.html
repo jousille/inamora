@@ -938,6 +938,14 @@ section .container { padding: 0; }
 @media(max-width:1000px){.product-store .store-card{flex-basis:calc((100% - 24px)/2)}}
 @media(max-width:640px){.product-store .store-card{flex-basis:100%}}
 </style>
+<style>
+.product-store .store-art{padding:16px;container-type:inline-size}
+.product-store .guide-stack-five{height:min(260px,72cqw);max-width:48%;width:auto;aspect-ratio:.655}
+.product-store .store-paper{width:min(180px,56cqw);box-sizing:border-box}
+.product-store .store-free .store-paper,.product-store .store-bureau .store-paper,.product-store .store-beauty .store-paper{width:min(180px,56cqw)}
+.product-store .store-art:has(.store-device) .store-paper{width:min(155px,46cqw);flex-shrink:0}
+.product-store .store-art:has(.store-device) .store-device{max-width:40%;box-sizing:border-box}
+</style>
 </head>
 <body>
 <nav class="nav"><div class="nav-inner">
