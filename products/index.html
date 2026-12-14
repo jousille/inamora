@@ -946,6 +946,11 @@ section .container { padding: 0; }
 .product-store .store-art:has(.store-device) .store-paper{width:min(155px,46cqw);flex-shrink:0}
 .product-store .store-art:has(.store-device) .store-device{max-width:40%;box-sizing:border-box}
 </style>
+<style>
+.product-store .store-card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+.product-store .store-art{width:100%;min-width:0;justify-self:stretch;aspect-ratio:4/3;height:auto}
+@media(max-width:640px){.product-store .store-card{width:100%;flex:0 0 100%}}
+</style>
 </head>
 <body>
 <nav class="nav"><div class="nav-inner">
